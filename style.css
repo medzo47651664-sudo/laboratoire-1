@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.navigation {
+    height: 55px;
+    background-color: #174f63;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    width: 85px;
+    height: 15px;
+    background-color: #a6b9bf;
+}
+
+.nav-links {
+    gap: 15px;
+}
+
+.nav-links span {
+    width: 65px;
+    height: 12px;
+    background-color: #39768a;
+}
+
+.nav-actions span {
+    display: block;
+    width: 45px;
+    height: 15px;
+    background-color: #a6b9bf;
+}
+
+.banner {
+    height: 230px;
+    background-color: #cbd2d4;
+    padding: 15px;
+}
+
+.arrow {
+    width: 0;
+    height: 0;
+    padding: 0;
+    background: transparent;
+}
+
+.arrow-left {
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-right: 15px solid #91a3a8;
+    border-left: 0;
+}
+
+.arrow-right {
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 15px solid #91a3a8;
+    border-right: 0;
+}
+
+.card-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-image {
+    height: 120px;
+    background-color: #cbd2d4;
+}
+
+.card-line {
+    width: 90%;
+    height: 12px;
+    background-color: #e5e7e8;
+}
+
+.card-line.short {
+    width: 65%;
+}
+
+.card-button {
+    width: 75%;
+    height: 25px;
+    background-color: #39768a;
+}
+
+@media (max-width: 575.98px) {
+    .nav-links span {
+        width: 20px;
+    }
+
+    .banner {
+        height: 160px;
+    }
+}
